@@ -18,7 +18,7 @@ These scripts pull resolved incidents from PagerDuty and write an Excel report (
 Clone the repo (or copy both scripts into one folder) and change into it:
 
 ```
-git clone <repo-url>
+git clone https://github.com/rlemos6326/pagerduty-reports.git
 cd <repo-folder>
 ```
 
